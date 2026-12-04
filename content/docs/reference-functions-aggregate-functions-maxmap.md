@@ -1,0 +1,49 @@
+> ## Documentation Index
+> Fetch the complete documentation index at: https://clickhouse.com/docs/llms.txt
+> Use this file to discover all available pages before exploring further.
+
+> Calculates the maximum from `value` array according to the keys specified in the `key` array.
+
+# maxMap
+
+## maxMappedArrays
+
+Introduced in: v20.5.0
+
+Calculates the maximum from `value` array according to the keys specified in the `key` array.
+
+> [!NOTE]
+>
+> * Passing a tuple of keys and value arrays is identical to passing an array of keys and an array of values.
+> * The number of elements in `key` and `value` must be the same for each row that is totaled.
+
+**Syntax**
+
+```sql theme={null}
+maxMappedArrays(key, value)
+maxMappedArrays(Tuple(key, value))
+```
+
+**Arguments**
+
+* `key` — Array of keys. [`Array(T)`](/docs/reference/data-types/array)
+* `value` — Array of values. [`Array(T)`](/docs/reference/data-types/array)
+
+**Returned value**
+
+Returns a tuple of two arrays: keys in sorted order, and values calculated for the corresponding keys. [`Tuple(Array(T), Array(T))`](/docs/reference/data-types/tuple)
+
+**Examples**
+
+**Usage example**
+
+```sql title=Query theme={null}
+SELECT maxMappedArrays(a, b)
+FROM VALUES('a Array(Char), b Array(Int64)', (['x', 'y'], [2, 2]), (['y', 'z'], [3, 1]));
+```
+
+```response title=Response theme={null}
+┌─maxMappedArrays(a, b)───┐
+│ (['x','y','z'],[2,3,1]) │
+└─────────────────────────┘
+```

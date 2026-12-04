@@ -1,0 +1,2630 @@
+{
+ "generated": "2026-10-23 10:40:18",
+ "cert_url": "https://clickhouse.com/learn/certification",
+ "domains": [
+  {
+   "id": "modeling",
+   "title": "Modeling data",
+   "objectives": [
+    {
+     "id": "modeling-1",
+     "title": "Create a new database",
+     "pages": [
+      {
+       "slug": "reference-statements-create-database",
+       "url": "https://clickhouse.com/docs/reference/statements/create/database",
+       "title": "CREATE DATABASE",
+       "bytes": 4703
+      }
+     ]
+    },
+    {
+     "id": "modeling-2",
+     "title": "Create a new table that satisfies a given criteria or matches a given file format",
+     "pages": [
+      {
+       "slug": "reference-statements-create-table",
+       "url": "https://clickhouse.com/docs/reference/statements/create/table",
+       "title": "CREATE TABLE",
+       "bytes": 17063
+      },
+      {
+       "slug": "reference-engines-table-engines-mergetree-family-mergetree",
+       "url": "https://clickhouse.com/docs/reference/engines/table-engines/mergetree-family/mergetree",
+       "title": "MergeTree table engine",
+       "bytes": 77336
+      },
+      {
+       "slug": "get-started-quickstarts-create-your-first-mergetree-table",
+       "url": "https://clickhouse.com/docs/get-started/quickstarts/create-your-first-mergetree-table",
+       "title": "Create your first MergeTree table",
+       "bytes": 12051
+      },
+      {
+       "slug": "reference-functions-table-functions-file",
+       "url": "https://clickhouse.com/docs/reference/functions/table-functions/file",
+       "title": "file",
+       "bytes": 10641
+      }
+     ]
+    },
+    {
+     "id": "modeling-3",
+     "title": "Choose efficient data types for columns when appropriate",
+     "pages": [
+      {
+       "slug": "reference-data-types-aggregatefunction",
+       "url": "https://clickhouse.com/docs/reference/data-types/aggregatefunction",
+       "title": "AggregateFunction Type",
+       "bytes": 4934
+      },
+      {
+       "slug": "reference-data-types-array",
+       "url": "https://clickhouse.com/docs/reference/data-types/array",
+       "title": "Array(T)",
+       "bytes": 4119
+      },
+      {
+       "slug": "reference-data-types-boolean",
+       "url": "https://clickhouse.com/docs/reference/data-types/boolean",
+       "title": "Bool",
+       "bytes": 864
+      },
+      {
+       "slug": "reference-data-types-data-types-binary-encoding",
+       "url": "https://clickhouse.com/docs/reference/data-types/data-types-binary-encoding",
+       "title": "Data types binary encoding specification",
+       "bytes": 7905
+      },
+      {
+       "slug": "reference-data-types-date",
+       "url": "https://clickhouse.com/docs/reference/data-types/date",
+       "title": "Date",
+       "bytes": 1617
+      },
+      {
+       "slug": "reference-data-types-date32",
+       "url": "https://clickhouse.com/docs/reference/data-types/date32",
+       "title": "Date32",
+       "bytes": 1560
+      },
+      {
+       "slug": "reference-data-types-datetime",
+       "url": "https://clickhouse.com/docs/reference/data-types/datetime",
+       "title": "DateTime",
+       "bytes": 11684
+      },
+      {
+       "slug": "reference-data-types-datetime64",
+       "url": "https://clickhouse.com/docs/reference/data-types/datetime64",
+       "title": "DateTime64",
+       "bytes": 7291
+      },
+      {
+       "slug": "reference-data-types-decimal",
+       "url": "https://clickhouse.com/docs/reference/data-types/decimal",
+       "title": "Decimal, Decimal(P), Decimal(P, S), Decimal32(S), Decimal64(S), Decimal128(S), Decimal256(S)",
+       "bytes": 4940
+      },
+      {
+       "slug": "reference-data-types-domains",
+       "url": "https://clickhouse.com/docs/reference/data-types/domains",
+       "title": "Domains",
+       "bytes": 1418
+      },
+      {
+       "slug": "reference-data-types-dynamic",
+       "url": "https://clickhouse.com/docs/reference/data-types/dynamic",
+       "title": "Dynamic",
+       "bytes": 29563
+      },
+      {
+       "slug": "reference-data-types-enum",
+       "url": "https://clickhouse.com/docs/reference/data-types/enum",
+       "title": "Enum",
+       "bytes": 7151
+      },
+      {
+       "slug": "reference-data-types-fixedstring",
+       "url": "https://clickhouse.com/docs/reference/data-types/fixedstring",
+       "title": "FixedString(N)",
+       "bytes": 3311
+      },
+      {
+       "slug": "reference-data-types-float",
+       "url": "https://clickhouse.com/docs/reference/data-types/float",
+       "title": "Float32 | Float64 | BFloat16 Types",
+       "bytes": 5571
+      },
+      {
+       "slug": "reference-data-types-geo",
+       "url": "https://clickhouse.com/docs/reference/data-types/geo",
+       "title": "Geometric",
+       "bytes": 7614
+      },
+      {
+       "slug": "reference-data-types-int-uint",
+       "url": "https://clickhouse.com/docs/reference/data-types/int-uint",
+       "title": "Int | UInt Types",
+       "bytes": 2173
+      },
+      {
+       "slug": "reference-data-types-ipv4",
+       "url": "https://clickhouse.com/docs/reference/data-types/ipv4",
+       "title": "IPv4",
+       "bytes": 2257
+      },
+      {
+       "slug": "reference-data-types-ipv6",
+       "url": "https://clickhouse.com/docs/reference/data-types/ipv6",
+       "title": "IPv6",
+       "bytes": 2480
+      },
+      {
+       "slug": "reference-data-types-lowcardinality",
+       "url": "https://clickhouse.com/docs/reference/data-types/lowcardinality",
+       "title": "LowCardinality(T)",
+       "bytes": 3596
+      },
+      {
+       "slug": "reference-data-types-map",
+       "url": "https://clickhouse.com/docs/reference/data-types/map",
+       "title": "Map(K, V)",
+       "bytes": 14095
+      },
+      {
+       "slug": "reference-data-types-nested-data-structures",
+       "url": "https://clickhouse.com/docs/reference/data-types/nested-data-structures",
+       "title": "Nested(name1 Type1, Name2 Type2, ...)",
+       "bytes": 13261
+      },
+      {
+       "slug": "reference-data-types-newjson",
+       "url": "https://clickhouse.com/docs/reference/data-types/newjson",
+       "title": "JSON Data Type",
+       "bytes": 74785
+      },
+      {
+       "slug": "reference-data-types-nullable",
+       "url": "https://clickhouse.com/docs/reference/data-types/nullable",
+       "title": "Nullable(T)",
+       "bytes": 2500
+      },
+      {
+       "slug": "reference-data-types-qbit",
+       "url": "https://clickhouse.com/docs/reference/data-types/qbit",
+       "title": "QBit Data Type",
+       "bytes": 10296
+      },
+      {
+       "slug": "reference-data-types-simpleaggregatefunction",
+       "url": "https://clickhouse.com/docs/reference/data-types/simpleaggregatefunction",
+       "title": "SimpleAggregateFunction Type",
+       "bytes": 4026
+      },
+      {
+       "slug": "reference-data-types-special-data-types",
+       "url": "https://clickhouse.com/docs/reference/data-types/special-data-types",
+       "title": "Special Data Types",
+       "bytes": 475
+      },
+      {
+       "slug": "reference-data-types-special-data-types-expression",
+       "url": "https://clickhouse.com/docs/reference/data-types/special-data-types/expression",
+       "title": "Expression",
+       "bytes": 321
+      },
+      {
+       "slug": "reference-data-types-special-data-types-interval",
+       "url": "https://clickhouse.com/docs/reference/data-types/special-data-types/interval",
+       "title": "Interval",
+       "bytes": 5466
+      },
+      {
+       "slug": "reference-data-types-special-data-types-nothing",
+       "url": "https://clickhouse.com/docs/reference/data-types/special-data-types/nothing",
+       "title": "Nothing",
+       "bytes": 745
+      },
+      {
+       "slug": "reference-data-types-special-data-types-set",
+       "url": "https://clickhouse.com/docs/reference/data-types/special-data-types/set",
+       "title": "Set",
+       "bytes": 340
+      },
+      {
+       "slug": "reference-data-types-string",
+       "url": "https://clickhouse.com/docs/reference/data-types/string",
+       "title": "String",
+       "bytes": 1886
+      },
+      {
+       "slug": "reference-data-types-time",
+       "url": "https://clickhouse.com/docs/reference/data-types/time",
+       "title": "Time",
+       "bytes": 4784
+      },
+      {
+       "slug": "reference-data-types-time64",
+       "url": "https://clickhouse.com/docs/reference/data-types/time64",
+       "title": "Time64",
+       "bytes": 5692
+      },
+      {
+       "slug": "reference-data-types-tuple",
+       "url": "https://clickhouse.com/docs/reference/data-types/tuple",
+       "title": "Tuple(T1, T2, ...)",
+       "bytes": 5532
+      },
+      {
+       "slug": "reference-data-types-uuid",
+       "url": "https://clickhouse.com/docs/reference/data-types/uuid",
+       "title": "UUID",
+       "bytes": 5975
+      },
+      {
+       "slug": "reference-data-types-variant",
+       "url": "https://clickhouse.com/docs/reference/data-types/variant",
+       "title": "Variant(T1, T2, ...)",
+       "bytes": 22112
+      }
+     ]
+    },
+    {
+     "id": "modeling-4",
+     "title": "Define an efficient primary key for a MergeTree table given the query pattern",
+     "pages": [
+      {
+       "slug": "concepts-best-practices-choosing-a-primary-key",
+       "url": "https://clickhouse.com/docs/concepts/best-practices/choosing-a-primary-key",
+       "title": "Choosing a primary key",
+       "bytes": 9438
+      },
+      {
+       "slug": "guides-clickhouse-data-modelling-sparse-primary-indexes",
+       "url": "https://clickhouse.com/docs/guides/clickhouse/data-modelling/sparse-primary-indexes",
+       "title": "A practical introduction to primary indexes in ClickHouse",
+       "bytes": 92278
+      },
+      {
+       "slug": "reference-engines-table-engines-mergetree-family-custom-partitioning-key",
+       "url": "https://clickhouse.com/docs/reference/engines/table-engines/mergetree-family/custom-partitioning-key",
+       "title": "Custom Partitioning Key",
+       "bytes": 10847
+      }
+     ]
+    },
+    {
+     "id": "modeling-5",
+     "title": "Define and query a Dictionary",
+     "pages": [
+      {
+       "slug": "concepts-features-dictionaries",
+       "url": "https://clickhouse.com/docs/concepts/features/dictionaries",
+       "title": "Dictionary",
+       "bytes": 17517
+      },
+      {
+       "slug": "concepts-features-dictionaries-best-practices",
+       "url": "https://clickhouse.com/docs/concepts/features/dictionaries/best-practices",
+       "title": "Dictionary best practices",
+       "bytes": 5808
+      },
+      {
+       "slug": "reference-statements-create-dictionary",
+       "url": "https://clickhouse.com/docs/reference/statements/create/dictionary",
+       "title": "CREATE DICTIONARY",
+       "bytes": 4800
+      },
+      {
+       "slug": "reference-statements-create-dictionary-layouts-overview",
+       "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/layouts/overview",
+       "title": "Dictionary layouts",
+       "bytes": 7187
+      },
+      {
+       "slug": "reference-statements-create-dictionary-layouts-flat",
+       "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/layouts/flat",
+       "title": "flat dictionary layout",
+       "bytes": 1381
+      },
+      {
+       "slug": "reference-statements-create-dictionary-layouts-hashed",
+       "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/layouts/hashed",
+       "title": "hashed dictionary layout types",
+       "bytes": 4091
+      },
+      {
+       "slug": "reference-statements-create-dictionary-sources-overview",
+       "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/overview",
+       "title": "Dictionary Sources",
+       "bytes": 5050
+      },
+      {
+       "slug": "reference-statements-create-dictionary-sources-clickhouse",
+       "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/clickhouse",
+       "title": "ClickHouse dictionary source",
+       "bytes": 2556
+      },
+      {
+       "slug": "reference-statements-create-dictionary-sources-local-file",
+       "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/local-file",
+       "title": "Local File dictionary source",
+       "bytes": 1364
+      },
+      {
+       "slug": "reference-statements-create-dictionary-sources-http",
+       "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/http",
+       "title": "HTTP(S) dictionary source",
+       "bytes": 3177
+      },
+      {
+       "slug": "reference-statements-create-dictionary-lifetime",
+       "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/lifetime",
+       "title": "Refreshing dictionary data using LIFETIME",
+       "bytes": 5868
+      },
+      {
+       "slug": "reference-statements-create-dictionary-attributes",
+       "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/attributes",
+       "title": "Dictionary attributes",
+       "bytes": 7683
+      },
+      {
+       "slug": "reference-functions-regular-functions-ext-dict-functions",
+       "url": "https://clickhouse.com/docs/reference/functions/regular-functions/ext-dict-functions",
+       "title": "Functions for Working with Dictionaries",
+       "bytes": 102214
+      },
+      {
+       "slug": "reference-functions-table-functions-dictionary",
+       "url": "https://clickhouse.com/docs/reference/functions/table-functions/dictionary",
+       "title": "dictionary",
+       "bytes": 1373
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inserting",
+   "title": "Inserting data",
+   "objectives": [
+    {
+     "id": "inserting-1",
+     "title": "Insert a local file into a table",
+     "pages": [
+      {
+       "slug": "get-started-quickstarts-insert-data-using-clickhouse-client",
+       "url": "https://clickhouse.com/docs/get-started/quickstarts/insert-data-using-clickhouse-client",
+       "title": "Insert data into ClickHouse Cloud using clickhouse-client",
+       "bytes": 6607
+      },
+      {
+       "slug": "reference-statements-insert-into",
+       "url": "https://clickhouse.com/docs/reference/statements/insert-into",
+       "title": "INSERT INTO",
+       "bytes": 14298
+      },
+      {
+       "slug": "concepts-features-interfaces-cli",
+       "url": "https://clickhouse.com/docs/concepts/features/interfaces/cli",
+       "title": "clickhousectl",
+       "bytes": 30095
+      },
+      {
+       "slug": "concepts-features-interfaces-client",
+       "url": "https://clickhouse.com/docs/concepts/features/interfaces/client",
+       "title": "ClickHouse Client",
+       "bytes": 44925
+      },
+      {
+       "slug": "reference-functions-table-functions-file",
+       "url": "https://clickhouse.com/docs/reference/functions/table-functions/file",
+       "title": "file",
+       "bytes": 10641
+      }
+     ]
+    },
+    {
+     "id": "inserting-2",
+     "title": "Insert a file from cloud storage into a table",
+     "pages": [
+      {
+       "slug": "reference-functions-table-functions-s3",
+       "url": "https://clickhouse.com/docs/reference/functions/table-functions/s3",
+       "title": "s3 Table Function",
+       "bytes": 24600
+      },
+      {
+       "slug": "reference-functions-table-functions-url",
+       "url": "https://clickhouse.com/docs/reference/functions/table-functions/url",
+       "title": "url",
+       "bytes": 12477
+      },
+      {
+       "slug": "reference-functions-table-functions-gcs",
+       "url": "https://clickhouse.com/docs/reference/functions/table-functions/gcs",
+       "title": "gcs",
+       "bytes": 10973
+      }
+     ]
+    },
+    {
+     "id": "inserting-3",
+     "title": "Insert a Parquet, CSV, or TSV file into a table",
+     "pages": [
+      {
+       "slug": "guides-clickhouse-data-formats-csv-tsv",
+       "url": "https://clickhouse.com/docs/guides/clickhouse/data-formats/csv-tsv",
+       "title": "Working with CSV and TSV data in ClickHouse",
+       "bytes": 15395
+      },
+      {
+       "slug": "guides-clickhouse-data-formats-parquet",
+       "url": "https://clickhouse.com/docs/guides/clickhouse/data-formats/parquet",
+       "title": "Working with Parquet in ClickHouse",
+       "bytes": 7710
+      },
+      {
+       "slug": "guides-clickhouse-data-formats-intro",
+       "url": "https://clickhouse.com/docs/guides/clickhouse/data-formats/intro",
+       "title": "Importing from various data formats to ClickHouse",
+       "bytes": 1326
+      },
+      {
+       "slug": "reference-formats-csv-csv",
+       "url": "https://clickhouse.com/docs/reference/formats/CSV/CSV",
+       "title": "CSV",
+       "bytes": 6804
+      },
+      {
+       "slug": "reference-formats-csv-csvwithnames",
+       "url": "https://clickhouse.com/docs/reference/formats/CSV/CSVWithNames",
+       "title": "CSVWithNames",
+       "bytes": 3854
+      },
+      {
+       "slug": "reference-formats-tabseparated-tabseparated",
+       "url": "https://clickhouse.com/docs/reference/formats/TabSeparated/TabSeparated",
+       "title": "TabSeparated",
+       "bytes": 11203
+      },
+      {
+       "slug": "reference-formats-tabseparated-tabseparatedwithnames",
+       "url": "https://clickhouse.com/docs/reference/formats/TabSeparated/TabSeparatedWithNames",
+       "title": "TabSeparatedWithNames",
+       "bytes": 4081
+      },
+      {
+       "slug": "reference-formats-parquet-parquet",
+       "url": "https://clickhouse.com/docs/reference/formats/Parquet/Parquet",
+       "title": "Parquet",
+       "bytes": 26789
+      }
+     ]
+    },
+    {
+     "id": "inserting-4",
+     "title": "Provide minor transformations to columns as they are being inserted",
+     "pages": [
+      {
+       "slug": "reference-statements-insert-into",
+       "url": "https://clickhouse.com/docs/reference/statements/insert-into",
+       "title": "INSERT INTO",
+       "bytes": 14298
+      },
+      {
+       "slug": "reference-functions-table-functions-input",
+       "url": "https://clickhouse.com/docs/reference/functions/table-functions/input",
+       "title": "input",
+       "bytes": 2135
+      },
+      {
+       "slug": "reference-functions-regular-functions-type-conversion-functions",
+       "url": "https://clickhouse.com/docs/reference/functions/regular-functions/type-conversion-functions",
+       "title": "Type conversion functions",
+       "bytes": 261323
+      },
+      {
+       "slug": "concepts-best-practices-selecting-an-insert-strategy",
+       "url": "https://clickhouse.com/docs/concepts/best-practices/selecting-an-insert-strategy",
+       "title": "Selecting an insert strategy",
+       "bytes": 25355
+      }
+     ]
+    },
+    {
+     "id": "inserting-5",
+     "title": "Insert data from one table into another",
+     "pages": [
+      {
+       "slug": "reference-statements-insert-into",
+       "url": "https://clickhouse.com/docs/reference/statements/insert-into",
+       "title": "INSERT INTO",
+       "bytes": 14298
+      },
+      {
+       "slug": "concepts-features-operations-insert-inserting-data",
+       "url": "https://clickhouse.com/docs/concepts/features/operations/insert/inserting-data",
+       "title": "Inserting ClickHouse data",
+       "bytes": 16381
+      },
+      {
+       "slug": "concepts-features-operations-insert-bulkinserts",
+       "url": "https://clickhouse.com/docs/concepts/features/operations/insert/bulkinserts",
+       "title": "Bulk inserts",
+       "bytes": 1785
+      },
+      {
+       "slug": "concepts-features-operations-insert-async-insert-select",
+       "url": "https://clickhouse.com/docs/concepts/features/operations/insert/async-insert-select",
+       "title": "Asynchronous INSERT ... SELECT",
+       "bytes": 5804
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "analyzing",
+   "title": "Analyzing data",
+   "objectives": [
+    {
+     "id": "analyzing-1",
+     "title": "Write a query that satisfies a given criteria",
+     "pages": [
+      {
+       "slug": "reference-statements-select",
+       "url": "https://clickhouse.com/docs/reference/statements/select",
+       "title": "SELECT",
+       "bytes": 12840
+      },
+      {
+       "slug": "reference-statements-select-where",
+       "url": "https://clickhouse.com/docs/reference/statements/select/where",
+       "title": "WHERE",
+       "bytes": 15457
+      },
+      {
+       "slug": "reference-statements-select-order-by",
+       "url": "https://clickhouse.com/docs/reference/statements/select/order-by",
+       "title": "ORDER BY",
+       "bytes": 23227
+      },
+      {
+       "slug": "reference-statements-select-limit",
+       "url": "https://clickhouse.com/docs/reference/statements/select/limit",
+       "title": "LIMIT",
+       "bytes": 12025
+      },
+      {
+       "slug": "reference-statements-select-limit-by",
+       "url": "https://clickhouse.com/docs/reference/statements/select/limit-by",
+       "title": "LIMIT BY",
+       "bytes": 6168
+      },
+      {
+       "slug": "reference-statements-select-having",
+       "url": "https://clickhouse.com/docs/reference/statements/select/having",
+       "title": "HAVING",
+       "bytes": 1345
+      },
+      {
+       "slug": "reference-statements-select-with",
+       "url": "https://clickhouse.com/docs/reference/statements/select/with",
+       "title": "WITH",
+       "bytes": 17495
+      },
+      {
+       "slug": "concepts-features-operations-select-joining-tables",
+       "url": "https://clickhouse.com/docs/concepts/features/operations/select/joining-tables",
+       "title": "Using JOINs in ClickHouse",
+       "bytes": 2519
+      }
+     ]
+    },
+    {
+     "id": "analyzing-2",
+     "title": "Write a query that uses regular functions (substring search, time bucketing)",
+     "pages": [
+      {
+       "slug": "reference-functions-regular-functions-string-functions",
+       "url": "https://clickhouse.com/docs/reference/functions/regular-functions/string-functions",
+       "title": "Functions for working with strings",
+       "bytes": 98608
+      },
+      {
+       "slug": "reference-functions-regular-functions-string-search-functions",
+       "url": "https://clickhouse.com/docs/reference/functions/regular-functions/string-search-functions",
+       "title": "Functions for Searching in Strings",
+       "bytes": 108937
+      },
+      {
+       "slug": "reference-functions-regular-functions-string-replace-functions",
+       "url": "https://clickhouse.com/docs/reference/functions/regular-functions/string-replace-functions",
+       "title": "Functions for string replacement",
+       "bytes": 15021
+      },
+      {
+       "slug": "reference-functions-regular-functions-date-time-functions",
+       "url": "https://clickhouse.com/docs/reference/functions/regular-functions/date-time-functions",
+       "title": "Functions for Working with Dates and Times",
+       "bytes": 193800
+      },
+      {
+       "slug": "reference-functions-regular-functions-type-conversion-functions",
+       "url": "https://clickhouse.com/docs/reference/functions/regular-functions/type-conversion-functions",
+       "title": "Type conversion functions",
+       "bytes": 261323
+      },
+      {
+       "slug": "reference-functions-regular-functions-conditional-functions",
+       "url": "https://clickhouse.com/docs/reference/functions/regular-functions/conditional-functions",
+       "title": "Conditional Functions",
+       "bytes": 16363
+      },
+      {
+       "slug": "reference-functions-regular-functions-rounding-functions",
+       "url": "https://clickhouse.com/docs/reference/functions/regular-functions/rounding-functions",
+       "title": "Rounding functions",
+       "bytes": 13389
+      },
+      {
+       "slug": "reference-functions-regular-functions-array-functions",
+       "url": "https://clickhouse.com/docs/reference/functions/regular-functions/array-functions",
+       "title": "Array Functions",
+       "bytes": 170480
+      }
+     ]
+    },
+    {
+     "id": "analyzing-3",
+     "title": "Write a query that uses aggregate functions (min/max/sum/avg, uniq, quantile)",
+     "pages": [
+      {
+       "slug": "reference-functions-aggregate-functions",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions",
+       "title": "Aggregate Functions",
+       "bytes": 4534
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-count",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/count",
+       "title": "count",
+       "bytes": 3440
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-min",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/min",
+       "title": "min",
+       "bytes": 1543
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-max",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/max",
+       "title": "max",
+       "bytes": 1890
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-sum",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/sum",
+       "title": "sum",
+       "bytes": 2038
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-avg",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/avg",
+       "title": "avg",
+       "bytes": 2720
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-uniq",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/uniq",
+       "title": "uniq",
+       "bytes": 3649
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-uniqexact",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/uniqExact",
+       "title": "uniqExact",
+       "bytes": 2380
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-uniqcombined",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/uniqCombined",
+       "title": "uniqCombined",
+       "bytes": 3573
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-quantile",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/quantile",
+       "title": "quantile",
+       "bytes": 3109
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-quantiles",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/quantiles",
+       "title": "quantiles Functions",
+       "bytes": 2765
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-quantileexact",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/quantileExact",
+       "title": "quantileExact Functions",
+       "bytes": 3084
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-quantiletdigest",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/quantileTDigest",
+       "title": "quantileTDigest",
+       "bytes": 2693
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-median",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/median",
+       "title": "median",
+       "bytes": 1991
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-argmax",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/argMax",
+       "title": "argMax",
+       "bytes": 2453
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-argmin",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/argMin",
+       "title": "argMin",
+       "bytes": 2641
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-any",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/any",
+       "title": "any",
+       "bytes": 2417
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-topk",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/topK",
+       "title": "topK",
+       "bytes": 2851
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-grouparray",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/groupArray",
+       "title": "groupArray",
+       "bytes": 1751
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-combinators",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/combinators",
+       "title": "Aggregate Function Combinators",
+       "bytes": 15743
+      }
+     ]
+    },
+    {
+     "id": "analyzing-4",
+     "title": "Use GROUP BY to compute buckets of aggregated values over a timeframe or grouping",
+     "pages": [
+      {
+       "slug": "reference-statements-select-group-by",
+       "url": "https://clickhouse.com/docs/reference/statements/select/group-by",
+       "title": "GROUP BY",
+       "bytes": 18048
+      },
+      {
+       "slug": "reference-functions-regular-functions-date-time-functions",
+       "url": "https://clickhouse.com/docs/reference/functions/regular-functions/date-time-functions",
+       "title": "Functions for Working with Dates and Times",
+       "bytes": 193800
+      },
+      {
+       "slug": "guides-use-cases-real-time-analytics-time-series-date-time-data-types",
+       "url": "https://clickhouse.com/docs/guides/use-cases/real-time-analytics/time-series/date-time-data-types",
+       "title": "Date and time data types - time-series",
+       "bytes": 9403
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "optimizing",
+   "title": "Optimizing query performance",
+   "objectives": [
+    {
+     "id": "optimizing-1",
+     "title": "Define a materialized view that stores the result of a non-aggregation query",
+     "pages": [
+      {
+       "slug": "concepts-features-materialized-views",
+       "url": "https://clickhouse.com/docs/concepts/features/materialized-views",
+       "title": "Materialized views",
+       "bytes": 1096
+      },
+      {
+       "slug": "concepts-features-materialized-views-incremental-materialized-view",
+       "url": "https://clickhouse.com/docs/concepts/features/materialized-views/incremental-materialized-view",
+       "title": "Incremental materialized view",
+       "bytes": 51025
+      },
+      {
+       "slug": "concepts-best-practices-use-materialized-views",
+       "url": "https://clickhouse.com/docs/concepts/best-practices/use-materialized-views",
+       "title": "Use materialized views",
+       "bytes": 6976
+      },
+      {
+       "slug": "get-started-quickstarts-create-your-first-materialized-view",
+       "url": "https://clickhouse.com/docs/get-started/quickstarts/create-your-first-materialized-view",
+       "title": "Create your first materialized view",
+       "bytes": 8474
+      },
+      {
+       "slug": "reference-statements-create-view",
+       "url": "https://clickhouse.com/docs/reference/statements/create/view",
+       "title": "CREATE VIEW",
+       "bytes": 34176
+      }
+     ]
+    },
+    {
+     "id": "optimizing-2",
+     "title": "Define a materialized view using AggregatingMergeTree or SummingMergeTree",
+     "pages": [
+      {
+       "slug": "reference-engines-table-engines-mergetree-family-aggregatingmergetree",
+       "url": "https://clickhouse.com/docs/reference/engines/table-engines/mergetree-family/aggregatingmergetree",
+       "title": "AggregatingMergeTree table engine",
+       "bytes": 9062
+      },
+      {
+       "slug": "reference-engines-table-engines-mergetree-family-summingmergetree",
+       "url": "https://clickhouse.com/docs/reference/engines/table-engines/mergetree-family/summingmergetree",
+       "title": "SummingMergeTree table engine",
+       "bytes": 9746
+      },
+      {
+       "slug": "reference-data-types-aggregatefunction",
+       "url": "https://clickhouse.com/docs/reference/data-types/aggregatefunction",
+       "title": "AggregateFunction Type",
+       "bytes": 4934
+      },
+      {
+       "slug": "reference-data-types-simpleaggregatefunction",
+       "url": "https://clickhouse.com/docs/reference/data-types/simpleaggregatefunction",
+       "title": "SimpleAggregateFunction Type",
+       "bytes": 4026
+      },
+      {
+       "slug": "concepts-features-materialized-views-cascading-materialized-views",
+       "url": "https://clickhouse.com/docs/concepts/features/materialized-views/cascading-materialized-views",
+       "title": "Cascading materialized views",
+       "bytes": 11329
+      },
+      {
+       "slug": "guides-use-cases-real-time-analytics-time-series-materialized-view-rollup",
+       "url": "https://clickhouse.com/docs/guides/use-cases/real-time-analytics/time-series/materialized-view-rollup",
+       "title": "Build a rollup with materialized views for fast time-series analytics",
+       "bytes": 10870
+      },
+      {
+       "slug": "reference-functions-aggregate-functions-combinators",
+       "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/combinators",
+       "title": "Aggregate Function Combinators",
+       "bytes": 15743
+      }
+     ]
+    },
+    {
+     "id": "optimizing-3",
+     "title": "Define a projection on a table",
+     "pages": [
+      {
+       "slug": "concepts-features-projections-projections",
+       "url": "https://clickhouse.com/docs/concepts/features/projections/projections",
+       "title": "Projections",
+       "bytes": 24442
+      },
+      {
+       "slug": "concepts-features-projections-materialized-views-versus-projections",
+       "url": "https://clickhouse.com/docs/concepts/features/projections/materialized-views-versus-projections",
+       "title": "Materialized views versus projections",
+       "bytes": 8703
+      },
+      {
+       "slug": "get-started-quickstarts-create-your-first-projection",
+       "url": "https://clickhouse.com/docs/get-started/quickstarts/create-your-first-projection",
+       "title": "Create your first projection",
+       "bytes": 8449
+      },
+      {
+       "slug": "reference-statements-alter-projection",
+       "url": "https://clickhouse.com/docs/reference/statements/alter/projection",
+       "title": "ALTER TABLE ... PROJECTION",
+       "bytes": 17687
+      }
+     ]
+    },
+    {
+     "id": "optimizing-4",
+     "title": "Define a set or minmax skipping index on a table",
+     "pages": [
+      {
+       "slug": "concepts-features-performance-skip-indexes-skipping-indexes",
+       "url": "https://clickhouse.com/docs/concepts/features/performance/skip-indexes/skipping-indexes",
+       "title": "Understanding ClickHouse data skipping indexes",
+       "bytes": 18245
+      },
+      {
+       "slug": "concepts-features-performance-skip-indexes-skipping-indexes-examples",
+       "url": "https://clickhouse.com/docs/concepts/features/performance/skip-indexes/skipping-indexes-examples",
+       "title": "Data skipping index examples",
+       "bytes": 10817
+      },
+      {
+       "slug": "concepts-best-practices-using-data-skipping-indices",
+       "url": "https://clickhouse.com/docs/concepts/best-practices/using-data-skipping-indices",
+       "title": "Use data skipping indices where appropriate",
+       "bytes": 14907
+      },
+      {
+       "slug": "reference-statements-alter-skipping-index",
+       "url": "https://clickhouse.com/docs/reference/statements/alter/skipping-index",
+       "title": "ALTER TABLE ... INDEX",
+       "bytes": 5481
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dedup",
+   "title": "Deduplication and mutations",
+   "objectives": [
+    {
+     "id": "dedup-1",
+     "title": "Perform a lightweight delete operation on a table",
+     "pages": [
+      {
+       "slug": "concepts-features-operations-delete-lightweight-delete",
+       "url": "https://clickhouse.com/docs/concepts/features/operations/delete/lightweight-delete",
+       "title": "Lightweight delete",
+       "bytes": 7941
+      },
+      {
+       "slug": "concepts-features-operations-delete-overview",
+       "url": "https://clickhouse.com/docs/concepts/features/operations/delete/overview",
+       "title": "Delete overview",
+       "bytes": 4659
+      },
+      {
+       "slug": "reference-statements-delete",
+       "url": "https://clickhouse.com/docs/reference/statements/delete",
+       "title": "DELETE",
+       "bytes": 7158
+      },
+      {
+       "slug": "reference-statements-alter-delete",
+       "url": "https://clickhouse.com/docs/reference/statements/alter/delete",
+       "title": "ALTER TABLE ... DELETE",
+       "bytes": 2652
+      },
+      {
+       "slug": "concepts-features-operations-delete-truncate",
+       "url": "https://clickhouse.com/docs/concepts/features/operations/delete/truncate",
+       "title": "Truncate Table",
+       "bytes": 3286
+      },
+      {
+       "slug": "concepts-features-operations-delete-drop-partition",
+       "url": "https://clickhouse.com/docs/concepts/features/operations/delete/drop-partition",
+       "title": "Dropping partitions",
+       "bytes": 3155
+      },
+      {
+       "slug": "concepts-features-operations-delete-ttl",
+       "url": "https://clickhouse.com/docs/concepts/features/operations/delete/ttl",
+       "title": "Manage data with TTL (time-to-live)",
+       "bytes": 10696
+      }
+     ]
+    },
+    {
+     "id": "dedup-2",
+     "title": "Implement an efficient upsert strategy using ReplacingMergeTree",
+     "pages": [
+      {
+       "slug": "reference-engines-table-engines-mergetree-family-replacingmergetree",
+       "url": "https://clickhouse.com/docs/reference/engines/table-engines/mergetree-family/replacingmergetree",
+       "title": "ReplacingMergeTree table engine",
+       "bytes": 8520
+      },
+      {
+       "slug": "concepts-features-operations-update-replacing-merge-tree",
+       "url": "https://clickhouse.com/docs/concepts/features/operations/update/replacing-merge-tree",
+       "title": "Working with the ReplacingMergeTree engine",
+       "bytes": 21270
+      },
+      {
+       "slug": "concepts-features-operations-update-overview",
+       "url": "https://clickhouse.com/docs/concepts/features/operations/update/overview",
+       "title": "Updates in ClickHouse",
+       "bytes": 19664
+      },
+      {
+       "slug": "reference-statements-alter-update",
+       "url": "https://clickhouse.com/docs/reference/statements/alter/update",
+       "title": "ALTER TABLE ... UPDATE",
+       "bytes": 3830
+      }
+     ]
+    },
+    {
+     "id": "dedup-3",
+     "title": "Implement an efficient strategy for frequent updates using CollapsingMergeTree",
+     "pages": [
+      {
+       "slug": "reference-engines-table-engines-mergetree-family-collapsingmergetree",
+       "url": "https://clickhouse.com/docs/reference/engines/table-engines/mergetree-family/collapsingmergetree",
+       "title": "CollapsingMergeTree table engine",
+       "bytes": 14236
+      },
+      {
+       "slug": "reference-engines-table-engines-mergetree-family-versionedcollapsingmergetree",
+       "url": "https://clickhouse.com/docs/reference/engines/table-engines/mergetree-family/versionedcollapsingmergetree",
+       "title": "VersionedCollapsingMergeTree table engine",
+       "bytes": 11301
+      },
+      {
+       "slug": "reference-engines-table-engines-mergetree-family-coalescingmergetree",
+       "url": "https://clickhouse.com/docs/reference/engines/table-engines/mergetree-family/coalescingmergetree",
+       "title": "CoalescingMergeTree table engine",
+       "bytes": 6357
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "slug": "reference-statements-distributed-ddl",
+   "url": "https://clickhouse.com/docs/reference/statements/distributed-ddl",
+   "title": "ON CLUSTER",
+   "bytes": 1738
+  },
+  {
+   "slug": "reference-engines-database-engines-atomic",
+   "url": "https://clickhouse.com/docs/reference/engines/database-engines/atomic",
+   "title": "Atomic",
+   "bytes": 6993
+  },
+  {
+   "slug": "reference-engines-database-engines-mysql",
+   "url": "https://clickhouse.com/docs/reference/engines/database-engines/mysql",
+   "title": "MySQL",
+   "bytes": 7674
+  },
+  {
+   "slug": "reference-engines-database-engines-postgresql",
+   "url": "https://clickhouse.com/docs/reference/engines/database-engines/postgresql",
+   "title": "PostgreSQL",
+   "bytes": 5761
+  },
+  {
+   "slug": "reference-engines-database-engines-materialized-postgresql",
+   "url": "https://clickhouse.com/docs/reference/engines/database-engines/materialized-postgresql",
+   "title": "MaterializedPostgreSQL",
+   "bytes": 17296
+  },
+  {
+   "slug": "reference-engines-database-engines-replicated",
+   "url": "https://clickhouse.com/docs/reference/engines/database-engines/replicated",
+   "title": "Replicated",
+   "bytes": 12600
+  },
+  {
+   "slug": "reference-engines-database-engines-sqlite",
+   "url": "https://clickhouse.com/docs/reference/engines/database-engines/sqlite",
+   "title": "SQLite",
+   "bytes": 3780
+  },
+  {
+   "slug": "reference-settings-session-settings-other",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/other",
+   "title": "Other session settings",
+   "bytes": 89545
+  },
+  {
+   "slug": "reference-system-tables-constraints",
+   "url": "https://clickhouse.com/docs/reference/system-tables/constraints",
+   "title": "system.constraints",
+   "bytes": 1399
+  },
+  {
+   "slug": "reference-statements-create-table-codec",
+   "url": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+   "title": "CODEC",
+   "bytes": 19574
+  },
+  {
+   "slug": "reference-statements-create-table-temporary-table",
+   "url": "https://clickhouse.com/docs/reference/statements/create/table/temporary-table",
+   "title": "CREATE TEMPORARY TABLE",
+   "bytes": 2762
+  },
+  {
+   "slug": "concepts-core-concepts-glossary",
+   "url": "https://clickhouse.com/docs/concepts/core-concepts/glossary",
+   "title": "Glossary",
+   "bytes": 486
+  },
+  {
+   "slug": "reference-statements-create-table-replace-table",
+   "url": "https://clickhouse.com/docs/reference/statements/create/table/replace-table",
+   "title": "REPLACE TABLE",
+   "bytes": 3303
+  },
+  {
+   "slug": "reference-engines-table-engines-mergetree-family-replication",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/mergetree-family/replication",
+   "title": "Replicated* table engines",
+   "bytes": 22802
+  },
+  {
+   "slug": "reference-engines-table-engines-special-merge",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/special/merge",
+   "title": "Merge table engine",
+   "bytes": 3917
+  },
+  {
+   "slug": "reference-settings-merge-tree-settings",
+   "url": "https://clickhouse.com/docs/reference/settings/merge-tree-settings",
+   "title": "MergeTree tables settings",
+   "bytes": 1379
+  },
+  {
+   "slug": "reference-statements-select-sample",
+   "url": "https://clickhouse.com/docs/reference/statements/select/sample",
+   "title": "SAMPLE",
+   "bytes": 5820
+  },
+  {
+   "slug": "reference-settings-merge-tree-settings-allow",
+   "url": "https://clickhouse.com/docs/reference/settings/merge-tree-settings/allow",
+   "title": "allow_* MergeTree table settings",
+   "bytes": 4174
+  },
+  {
+   "slug": "reference-settings-session-settings-max-insert",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/max-insert",
+   "title": "max_insert_* session settings",
+   "bytes": 7116
+  },
+  {
+   "slug": "reference-settings-session-settings-max-threads",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/max-threads",
+   "title": "max_threads_* session settings",
+   "bytes": 3147
+  },
+  {
+   "slug": "reference-settings-session-settings-force",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/force",
+   "title": "force_* session settings",
+   "bytes": 6095
+  },
+  {
+   "slug": "reference-functions-regular-functions-tuple-map-functions",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/tuple-map-functions",
+   "title": "Map functions",
+   "bytes": 31131
+  },
+  {
+   "slug": "reference-functions-regular-functions-json-functions",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/json-functions",
+   "title": "JSON Functions",
+   "bytes": 62381
+  },
+  {
+   "slug": "reference-engines-table-engines-mergetree-family-textindexes",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/mergetree-family/textindexes",
+   "title": "Full-text Search with Text Indexes",
+   "bytes": 109352
+  },
+  {
+   "slug": "reference-statements-create-function",
+   "url": "https://clickhouse.com/docs/reference/statements/create/function",
+   "title": "CREATE FUNCTION",
+   "bytes": 2893
+  },
+  {
+   "slug": "reference-engines-table-engines-mergetree-family-annindexes",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/mergetree-family/annindexes",
+   "title": "Exact and Approximate Vector Search",
+   "bytes": 52166
+  },
+  {
+   "slug": "reference-functions-regular-functions-comparison-functions",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/comparison-functions",
+   "title": "Comparison Functions",
+   "bytes": 17655
+  },
+  {
+   "slug": "reference-functions-regular-functions-in-functions",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/in-functions",
+   "title": "Functions for Implementing the IN Operator",
+   "bytes": 395
+  },
+  {
+   "slug": "reference-functions-regular-functions-geo-coordinates",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/geo/coordinates",
+   "title": "Functions for Working with Geographical Coordinates",
+   "bytes": 13288
+  },
+  {
+   "slug": "reference-settings-session-settings-force-optimize",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/force-optimize",
+   "title": "force_optimize_* session settings",
+   "bytes": 2794
+  },
+  {
+   "slug": "reference-statements-select-from",
+   "url": "https://clickhouse.com/docs/reference/statements/select/from",
+   "title": "FROM",
+   "bytes": 5093
+  },
+  {
+   "slug": "reference-statements-optimize",
+   "url": "https://clickhouse.com/docs/reference/statements/optimize",
+   "title": "OPTIMIZE",
+   "bytes": 12906
+  },
+  {
+   "slug": "reference-settings-merge-tree-settings-other",
+   "url": "https://clickhouse.com/docs/reference/settings/merge-tree-settings/other",
+   "title": "Other MergeTree table settings",
+   "bytes": 32637
+  },
+  {
+   "slug": "concepts-features-configuration-server-config-storing-data",
+   "url": "https://clickhouse.com/docs/concepts/features/configuration/server-config/storing-data",
+   "title": "External disks for storing data",
+   "bytes": 51761
+  },
+  {
+   "slug": "reference-engines-table-engines-integrations-hdfs",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/integrations/hdfs",
+   "title": "HDFS table engine",
+   "bytes": 11524
+  },
+  {
+   "slug": "concepts-features-backup-restore-local-disk",
+   "url": "https://clickhouse.com/docs/concepts/features/backup-restore/local-disk",
+   "title": "BACKUP / RESTORE to disk",
+   "bytes": 12567
+  },
+  {
+   "slug": "reference-statements-alter-partition",
+   "url": "https://clickhouse.com/docs/reference/statements/alter/partition",
+   "title": "ALTER TABLE ... PARTITION",
+   "bytes": 20489
+  },
+  {
+   "slug": "reference-settings-server-settings-settings-other",
+   "url": "https://clickhouse.com/docs/reference/settings/server-settings/settings/other",
+   "title": "Other server settings",
+   "bytes": 123755
+  },
+  {
+   "slug": "reference-system-tables-storage-policies",
+   "url": "https://clickhouse.com/docs/reference/system-tables/storage_policies",
+   "title": "system.storage_policies",
+   "bytes": 4766
+  },
+  {
+   "slug": "reference-system-tables-disks",
+   "url": "https://clickhouse.com/docs/reference/system-tables/disks",
+   "title": "system.disks",
+   "bytes": 3447
+  },
+  {
+   "slug": "reference-settings-server-settings-settings-background",
+   "url": "https://clickhouse.com/docs/reference/settings/server-settings/settings/background",
+   "title": "background_* server settings",
+   "bytes": 3571
+  },
+  {
+   "slug": "reference-system-tables-part-log",
+   "url": "https://clickhouse.com/docs/reference/system-tables/part_log",
+   "title": "system.part_log",
+   "bytes": 10147
+  },
+  {
+   "slug": "reference-system-tables-parts",
+   "url": "https://clickhouse.com/docs/reference/system-tables/parts",
+   "title": "system.parts",
+   "bytes": 16103
+  },
+  {
+   "slug": "reference-settings-merge-tree-settings-min-bytes",
+   "url": "https://clickhouse.com/docs/reference/settings/merge-tree-settings/min-bytes",
+   "title": "min_bytes_* MergeTree table settings",
+   "bytes": 1710
+  },
+  {
+   "slug": "reference-statements-alter-column",
+   "url": "https://clickhouse.com/docs/reference/statements/alter/column",
+   "title": "ALTER TABLE ... COLUMN",
+   "bytes": 19699
+  },
+  {
+   "slug": "get-started-quickstarts-home",
+   "url": "https://clickhouse.com/docs/get-started/quickstarts/home",
+   "title": "Quickstarts explorer",
+   "bytes": 536
+  },
+  {
+   "slug": "get-started-setup-cloud",
+   "url": "https://clickhouse.com/docs/get-started/setup/cloud",
+   "title": "ClickHouse Cloud quick start",
+   "bytes": 8241
+  },
+  {
+   "slug": "reference-settings-server-settings-settings-user",
+   "url": "https://clickhouse.com/docs/reference/settings/server-settings/settings/user",
+   "title": "user_* server settings",
+   "bytes": 3968
+  },
+  {
+   "slug": "reference-statements-describe-table",
+   "url": "https://clickhouse.com/docs/reference/statements/describe-table",
+   "title": "DESCRIBE TABLE",
+   "bytes": 4537
+  },
+  {
+   "slug": "reference-functions-table-functions-format",
+   "url": "https://clickhouse.com/docs/reference/functions/table-functions/format",
+   "title": "format",
+   "bytes": 2455
+  },
+  {
+   "slug": "reference-functions-table-functions-remote",
+   "url": "https://clickhouse.com/docs/reference/functions/table-functions/remote",
+   "title": "remote, remoteSecure",
+   "bytes": 9489
+  },
+  {
+   "slug": "reference-functions-table-functions-hdfs",
+   "url": "https://clickhouse.com/docs/reference/functions/table-functions/hdfs",
+   "title": "hdfs",
+   "bytes": 5085
+  },
+  {
+   "slug": "reference-settings-session-settings-engine-file",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/engine-file",
+   "title": "engine_file_* session settings",
+   "bytes": 1885
+  },
+  {
+   "slug": "reference-settings-session-settings-storage",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/storage",
+   "title": "storage_* session settings",
+   "bytes": 1018
+  },
+  {
+   "slug": "reference-settings-formats-input-format",
+   "url": "https://clickhouse.com/docs/reference/settings/formats/input-format",
+   "title": "input_format_* format settings",
+   "bytes": 42763
+  },
+  {
+   "slug": "reference-formats-rowbinary-rowbinarywithnamesandtypes",
+   "url": "https://clickhouse.com/docs/reference/formats/RowBinary/RowBinaryWithNamesAndTypes",
+   "title": "RowBinaryWithNamesAndTypes",
+   "bytes": 3332
+  },
+  {
+   "slug": "reference-formats-native",
+   "url": "https://clickhouse.com/docs/reference/formats/Native",
+   "title": "Native",
+   "bytes": 18759
+  },
+  {
+   "slug": "reference-settings-formats-date-time",
+   "url": "https://clickhouse.com/docs/reference/settings/formats/date-time",
+   "title": "date_time_* format settings",
+   "bytes": 5341
+  },
+  {
+   "slug": "reference-functions-regular-functions-other-functions",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/other-functions",
+   "title": "Other functions",
+   "bytes": 184133
+  },
+  {
+   "slug": "reference-syntax",
+   "url": "https://clickhouse.com/docs/reference/syntax",
+   "title": "Syntax",
+   "bytes": 20809
+  },
+  {
+   "slug": "reference-functions-regular-functions-ip-address-functions",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/ip-address-functions",
+   "title": "Functions for working with IPv4 and IPv6 addresses",
+   "bytes": 35052
+  },
+  {
+   "slug": "reference-settings-session-settings-allow-suspicious",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/allow-suspicious",
+   "title": "allow_suspicious_* session settings",
+   "bytes": 2958
+  },
+  {
+   "slug": "reference-settings-session-settings-low-cardinality",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/low-cardinality",
+   "title": "low_cardinality_* session settings",
+   "bytes": 2228
+  },
+  {
+   "slug": "reference-settings-formats-output-format",
+   "url": "https://clickhouse.com/docs/reference/settings/formats/output-format",
+   "title": "output_format_* format settings",
+   "bytes": 41405
+  },
+  {
+   "slug": "reference-statements-select-array-join",
+   "url": "https://clickhouse.com/docs/reference/statements/select/array-join",
+   "title": "ARRAY JOIN",
+   "bytes": 12792
+  },
+  {
+   "slug": "concepts-best-practices-json-type",
+   "url": "https://clickhouse.com/docs/concepts/best-practices/json-type",
+   "title": "Use JSON where appropriate",
+   "bytes": 15858
+  },
+  {
+   "slug": "reference-settings-merge-tree-settings-write",
+   "url": "https://clickhouse.com/docs/reference/settings/merge-tree-settings/write",
+   "title": "write_* MergeTree table settings",
+   "bytes": 1753
+  },
+  {
+   "slug": "concepts-features-interfaces-schema-inference",
+   "url": "https://clickhouse.com/docs/concepts/features/interfaces/schema-inference",
+   "title": "Automatic schema inference from input data",
+   "bytes": 110947
+  },
+  {
+   "slug": "reference-settings-formats-schema-inference",
+   "url": "https://clickhouse.com/docs/reference/settings/formats/schema-inference",
+   "title": "schema_inference_* format settings",
+   "bytes": 2238
+  },
+  {
+   "slug": "reference-settings-formats-other",
+   "url": "https://clickhouse.com/docs/reference/settings/formats/other",
+   "title": "Other format settings",
+   "bytes": 4023
+  },
+  {
+   "slug": "reference-formats-json-jsoneachrow",
+   "url": "https://clickhouse.com/docs/reference/formats/JSON/JSONEachRow",
+   "title": "JSONEachRow",
+   "bytes": 5598
+  },
+  {
+   "slug": "reference-formats-customseparated-customseparated",
+   "url": "https://clickhouse.com/docs/reference/formats/CustomSeparated/CustomSeparated",
+   "title": "CustomSeparated",
+   "bytes": 5604
+  },
+  {
+   "slug": "reference-formats-values",
+   "url": "https://clickhouse.com/docs/reference/formats/Values",
+   "title": "Values",
+   "bytes": 4141
+  },
+  {
+   "slug": "reference-settings-merge-tree-settings-object-shared",
+   "url": "https://clickhouse.com/docs/reference/settings/merge-tree-settings/object-shared",
+   "title": "object_shared_* MergeTree table settings",
+   "bytes": 3490
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-distinctdynamictypes",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/distinctDynamicTypes",
+   "title": "distinctDynamicTypes",
+   "bytes": 1327
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-distinctjsonpaths",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/distinctJSONPaths",
+   "title": "distinctJSONPaths",
+   "bytes": 1694
+  },
+  {
+   "slug": "reference-functions-regular-functions-distance-functions",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/distance-functions",
+   "title": "Distance functions",
+   "bytes": 34553
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-anylast",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/anyLast",
+   "title": "anyLast",
+   "bytes": 1600
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-sumwithoverflow",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/sumWithOverflow",
+   "title": "sumWithOverflow",
+   "bytes": 2396
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-groupbitand",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/groupBitAnd",
+   "title": "groupBitAnd",
+   "bytes": 988
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-groupbitor",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/groupBitOr",
+   "title": "groupBitOr",
+   "bytes": 982
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-groupbitxor",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/groupBitXor",
+   "title": "groupBitXor",
+   "bytes": 990
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-grouparrayarray",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/groupArrayArray",
+   "title": "groupArrayArray",
+   "bytes": 1829
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-groupuniqarray",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/groupUniqArray",
+   "title": "groupUniqArray",
+   "bytes": 1474
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-summap",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/sumMap",
+   "title": "sumMap",
+   "bytes": 4112
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-minmap",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/minMap",
+   "title": "minMap",
+   "bytes": 1432
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-maxmap",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/maxMap",
+   "title": "maxMap",
+   "bytes": 1415
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-timeseriesgrouparray",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/timeSeriesGroupArray",
+   "title": "timeSeriesGroupArray",
+   "bytes": 3425
+  },
+  {
+   "slug": "reference-statements-in",
+   "url": "https://clickhouse.com/docs/reference/statements/in",
+   "title": "IN",
+   "bytes": 18589
+  },
+  {
+   "slug": "reference-functions-regular-functions-overview",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/overview",
+   "title": "Regular Functions",
+   "bytes": 6518
+  },
+  {
+   "slug": "reference-functions-regular-functions-uuid-functions",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/uuid-functions",
+   "title": "Functions for Working with UUIDs",
+   "bytes": 23945
+  },
+  {
+   "slug": "reference-functions-regular-functions-arithmetic-functions",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/arithmetic-functions",
+   "title": "Arithmetic Functions",
+   "bytes": 42004
+  },
+  {
+   "slug": "get-started-migrate-postgres-migration-guide-migration-guide-part3",
+   "url": "https://clickhouse.com/docs/get-started/migrate/postgres/migration-guide/migration-guide-part3",
+   "title": "Data modeling techniques",
+   "bytes": 18737
+  },
+  {
+   "slug": "guides-clickhouse-data-modelling-compression-compression-in-clickhouse",
+   "url": "https://clickhouse.com/docs/guides/clickhouse/data-modelling/compression/compression-in-clickhouse",
+   "title": "Compression in ClickHouse",
+   "bytes": 17754
+  },
+  {
+   "slug": "get-started-setup-install",
+   "url": "https://clickhouse.com/docs/get-started/setup/install",
+   "title": "Installation instructions",
+   "bytes": 1731
+  },
+  {
+   "slug": "get-started-about-distinctive-features",
+   "url": "https://clickhouse.com/docs/get-started/about/distinctive-features",
+   "title": "Distinctive Features of ClickHouse",
+   "bytes": 7515
+  },
+  {
+   "slug": "reference-settings-merge-tree-settings-index-granularity",
+   "url": "https://clickhouse.com/docs/reference/settings/merge-tree-settings/index-granularity",
+   "title": "index_granularity_* MergeTree table settings",
+   "bytes": 831
+  },
+  {
+   "slug": "reference-statements-explain",
+   "url": "https://clickhouse.com/docs/reference/statements/explain",
+   "title": "EXPLAIN",
+   "bytes": 68048
+  },
+  {
+   "slug": "reference-statements-detach",
+   "url": "https://clickhouse.com/docs/reference/statements/detach",
+   "title": "DETACH",
+   "bytes": 2841
+  },
+  {
+   "slug": "reference-statements-select-join",
+   "url": "https://clickhouse.com/docs/reference/statements/select/join",
+   "title": "JOIN",
+   "bytes": 34363
+  },
+  {
+   "slug": "reference-engines-table-engines-special-join",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/special/join",
+   "title": "Join table engine",
+   "bytes": 5680
+  },
+  {
+   "slug": "reference-engines-table-engines-integrations-embedded-rocksdb",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/integrations/embedded-rocksdb",
+   "title": "EmbeddedRocksDB table engine",
+   "bytes": 6291
+  },
+  {
+   "slug": "reference-engines-table-engines-special-dictionary",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/special/dictionary",
+   "title": "Dictionary table engine",
+   "bytes": 2768
+  },
+  {
+   "slug": "get-started-sample-datasets-stackoverflow",
+   "url": "https://clickhouse.com/docs/get-started/sample-datasets/stackoverflow",
+   "title": "Analyzing Stack Overflow data with ClickHouse",
+   "bytes": 15898
+  },
+  {
+   "slug": "reference-statements-create-dictionary-layouts-ssd-cache",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/layouts/ssd-cache",
+   "title": "ssd_cache dictionary layout types",
+   "bytes": 2668
+  },
+  {
+   "slug": "reference-statements-create-dictionary-sources-postgresql",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/postgresql",
+   "title": "PostgreSQL dictionary source",
+   "bytes": 4194
+  },
+  {
+   "slug": "reference-statements-create-dictionary-layouts-hierarchical",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/layouts/hierarchical",
+   "title": "Hierarchical dictionaries",
+   "bytes": 2419
+  },
+  {
+   "slug": "reference-statements-create-dictionary-layouts-polygon",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/layouts/polygon",
+   "title": "Polygon dictionaries",
+   "bytes": 5202
+  },
+  {
+   "slug": "reference-statements-create-dictionary-layouts-regexp-tree",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/layouts/regexp-tree",
+   "title": "Regular expression tree dictionary layout",
+   "bytes": 9969
+  },
+  {
+   "slug": "reference-system-tables-dictionaries",
+   "url": "https://clickhouse.com/docs/reference/system-tables/dictionaries",
+   "title": "system.dictionaries",
+   "bytes": 6715
+  },
+  {
+   "slug": "reference-statements-create-dictionary-embedded",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/embedded",
+   "title": "Embedded (geobase) dictionaries",
+   "bytes": 3421
+  },
+  {
+   "slug": "reference-statements-create-dictionary-layouts-hashed-array",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/layouts/hashed-array",
+   "title": "hashed_array dictionary layout types",
+   "bytes": 1443
+  },
+  {
+   "slug": "reference-statements-create-dictionary-layouts-range-hashed",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/layouts/range-hashed",
+   "title": "range_hashed dictionary layout types",
+   "bytes": 8919
+  },
+  {
+   "slug": "reference-statements-create-dictionary-layouts-cache",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/layouts/cache",
+   "title": "cache dictionary layout",
+   "bytes": 6569
+  },
+  {
+   "slug": "reference-statements-create-dictionary-layouts-direct",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/layouts/direct",
+   "title": "direct dictionary layout",
+   "bytes": 1400
+  },
+  {
+   "slug": "reference-statements-create-dictionary-layouts-ip-trie",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/layouts/ip-trie",
+   "title": "ip_trie dictionary layout",
+   "bytes": 3134
+  },
+  {
+   "slug": "reference-statements-create-dictionary-sources-executable-file",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/executable-file",
+   "title": "Executable File dictionary source",
+   "bytes": 3009
+  },
+  {
+   "slug": "reference-statements-create-dictionary-sources-executable-pool",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/executable-pool",
+   "title": "Executable Pool dictionary source",
+   "bytes": 4061
+  },
+  {
+   "slug": "reference-statements-create-dictionary-sources-odbc",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/odbc",
+   "title": "ODBC dictionary source",
+   "bytes": 7727
+  },
+  {
+   "slug": "reference-statements-create-dictionary-sources-mysql",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/mysql",
+   "title": "MySQL dictionary source",
+   "bytes": 6413
+  },
+  {
+   "slug": "reference-statements-create-dictionary-sources-mongodb",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/mongodb",
+   "title": "MongoDB dictionary source",
+   "bytes": 1689
+  },
+  {
+   "slug": "reference-statements-create-dictionary-sources-redis",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/redis",
+   "title": "Redis dictionary source",
+   "bytes": 1450
+  },
+  {
+   "slug": "reference-statements-create-dictionary-sources-cassandra",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/cassandra",
+   "title": "Cassandra dictionary source",
+   "bytes": 3550
+  },
+  {
+   "slug": "reference-statements-create-dictionary-sources-ytsaurus",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/ytsaurus",
+   "title": "YTsaurus dictionary source",
+   "bytes": 2026
+  },
+  {
+   "slug": "reference-statements-create-dictionary-sources-yamlregexptree",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/yamlregexptree",
+   "title": "YAMLRegExpTree dictionary source",
+   "bytes": 3402
+  },
+  {
+   "slug": "reference-statements-create-dictionary-sources-null",
+   "url": "https://clickhouse.com/docs/reference/statements/create/dictionary/sources/null",
+   "title": "Null dictionary source",
+   "bytes": 726
+  },
+  {
+   "slug": "reference-engines-table-engines-special-distributed",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/special/distributed",
+   "title": "Distributed table engine",
+   "bytes": 24321
+  },
+  {
+   "slug": "reference-settings-server-settings-settings-query",
+   "url": "https://clickhouse.com/docs/reference/settings/server-settings/settings/query",
+   "title": "query_* server settings",
+   "bytes": 21594
+  },
+  {
+   "slug": "reference-settings-formats-format",
+   "url": "https://clickhouse.com/docs/reference/settings/formats/format",
+   "title": "format_* format settings",
+   "bytes": 3330
+  },
+  {
+   "slug": "get-started-quickstarts-obtain-your-cloud-connection-details",
+   "url": "https://clickhouse.com/docs/get-started/quickstarts/obtain-your-cloud-connection-details",
+   "title": "Obtain your Cloud connection details",
+   "bytes": 8179
+  },
+  {
+   "slug": "reference-statements-select-apply-modifier",
+   "url": "https://clickhouse.com/docs/reference/statements/select/apply_modifier",
+   "title": "APPLY modifier",
+   "bytes": 904
+  },
+  {
+   "slug": "reference-statements-select-except-modifier",
+   "url": "https://clickhouse.com/docs/reference/statements/select/except_modifier",
+   "title": "EXCEPT modifier",
+   "bytes": 885
+  },
+  {
+   "slug": "reference-statements-select-replace-modifier",
+   "url": "https://clickhouse.com/docs/reference/statements/select/replace_modifier",
+   "title": "REPLACE modifier",
+   "bytes": 1136
+  },
+  {
+   "slug": "concepts-features-tools-and-utilities-clickhouse-local",
+   "url": "https://clickhouse.com/docs/concepts/features/tools-and-utilities/clickhouse-local",
+   "title": "clickhouse-local",
+   "bytes": 22032
+  },
+  {
+   "slug": "concepts-features-interfaces-http",
+   "url": "https://clickhouse.com/docs/concepts/features/interfaces/http",
+   "title": "HTTP interface",
+   "bytes": 60593
+  },
+  {
+   "slug": "reference-settings-session-settings-insert",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/insert",
+   "title": "insert_* session settings",
+   "bytes": 5841
+  },
+  {
+   "slug": "reference-settings-session-settings-async-insert",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/async-insert",
+   "title": "async_insert_* session settings",
+   "bytes": 3287
+  },
+  {
+   "slug": "reference-engines-table-engines-special-buffer",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/special/buffer",
+   "title": "Buffer table engine",
+   "bytes": 6869
+  },
+  {
+   "slug": "reference-settings-session-settings-wait-for",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/wait-for",
+   "title": "wait_for_* session settings",
+   "bytes": 1274
+  },
+  {
+   "slug": "reference-system-tables-documentation",
+   "url": "https://clickhouse.com/docs/reference/system-tables/documentation",
+   "title": "system.documentation",
+   "bytes": 8303
+  },
+  {
+   "slug": "reference-engines-table-engines-special-external-data",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/special/external-data",
+   "title": "External data for query processing",
+   "bytes": 4181
+  },
+  {
+   "slug": "reference-settings-session-settings-send",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/send",
+   "title": "send_* session settings",
+   "bytes": 1882
+  },
+  {
+   "slug": "reference-settings-session-settings",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings",
+   "title": "Session Settings",
+   "bytes": 544
+  },
+  {
+   "slug": "reference-formats-vertical",
+   "url": "https://clickhouse.com/docs/reference/formats/Vertical",
+   "title": "Vertical",
+   "bytes": 2465
+  },
+  {
+   "slug": "reference-functions-table-functions-s3cluster",
+   "url": "https://clickhouse.com/docs/reference/functions/table-functions/s3Cluster",
+   "title": "s3Cluster",
+   "bytes": 5734
+  },
+  {
+   "slug": "reference-engines-table-engines-integrations-s3",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/integrations/s3",
+   "title": "S3 table engine",
+   "bytes": 27962
+  },
+  {
+   "slug": "concepts-features-configuration-server-config-named-collections",
+   "url": "https://clickhouse.com/docs/concepts/features/configuration/server-config/named-collections",
+   "title": "Named collections",
+   "bytes": 22980
+  },
+  {
+   "slug": "reference-settings-session-settings-s3",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/s3",
+   "title": "s3_* session settings",
+   "bytes": 6139
+  },
+  {
+   "slug": "reference-settings-session-settings-url",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/url",
+   "title": "url_* session settings",
+   "bytes": 2930
+  },
+  {
+   "slug": "reference-engines-table-engines-special-url",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/special/url",
+   "title": "URL table engine",
+   "bytes": 8883
+  },
+  {
+   "slug": "reference-functions-table-functions-azureblobstorage",
+   "url": "https://clickhouse.com/docs/reference/functions/table-functions/azureBlobStorage",
+   "title": "azureBlobStorage",
+   "bytes": 12801
+  },
+  {
+   "slug": "reference-functions-table-functions-urlcluster",
+   "url": "https://clickhouse.com/docs/reference/functions/table-functions/urlCluster",
+   "title": "urlCluster",
+   "bytes": 3585
+  },
+  {
+   "slug": "reference-settings-session-settings-parallel-replicas",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/parallel-replicas",
+   "title": "parallel_replicas_* session settings",
+   "bytes": 11003
+  },
+  {
+   "slug": "reference-settings-server-settings-settings-max",
+   "url": "https://clickhouse.com/docs/reference/settings/server-settings/settings/max",
+   "title": "max_* server settings",
+   "bytes": 9156
+  },
+  {
+   "slug": "reference-settings-session-settings-enable",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/enable",
+   "title": "enable_* session settings",
+   "bytes": 29515
+  },
+  {
+   "slug": "concepts-features-configuration-settings-permissions-for-queries",
+   "url": "https://clickhouse.com/docs/concepts/features/configuration/settings/permissions-for-queries",
+   "title": "Permissions for queries",
+   "bytes": 8720
+  },
+  {
+   "slug": "reference-settings-formats-format-csv",
+   "url": "https://clickhouse.com/docs/reference/settings/formats/format-csv",
+   "title": "format_csv_* format settings",
+   "bytes": 932
+  },
+  {
+   "slug": "reference-formats-tabseparated-tabseparatedraw",
+   "url": "https://clickhouse.com/docs/reference/formats/TabSeparated/TabSeparatedRaw",
+   "title": "TabSeparatedRaw",
+   "bytes": 3498
+  },
+  {
+   "slug": "reference-statements-select-into-outfile",
+   "url": "https://clickhouse.com/docs/reference/statements/select/into-outfile",
+   "title": "INTO OUTFILE",
+   "bytes": 3024
+  },
+  {
+   "slug": "reference-formats-csv-csvwithnamesandtypes",
+   "url": "https://clickhouse.com/docs/reference/formats/CSV/CSVWithNamesAndTypes",
+   "title": "CSVWithNamesAndTypes",
+   "bytes": 4443
+  },
+  {
+   "slug": "reference-formats-customseparated-customseparatedwithnames",
+   "url": "https://clickhouse.com/docs/reference/formats/CustomSeparated/CustomSeparatedWithNames",
+   "title": "CustomSeparatedWithNames",
+   "bytes": 4238
+  },
+  {
+   "slug": "guides-clickhouse-data-formats-templates-regex",
+   "url": "https://clickhouse.com/docs/guides/clickhouse/data-formats/templates-regex",
+   "title": "Importing and exporting custom text data using templates and regex in ClickHouse",
+   "bytes": 9956
+  },
+  {
+   "slug": "guides-clickhouse-data-formats-json-intro",
+   "url": "https://clickhouse.com/docs/guides/clickhouse/data-formats/json/intro",
+   "title": "Working with JSON",
+   "bytes": 1403
+  },
+  {
+   "slug": "guides-clickhouse-data-formats-binary",
+   "url": "https://clickhouse.com/docs/guides/clickhouse/data-formats/binary",
+   "title": "Using native and binary formats in ClickHouse",
+   "bytes": 9033
+  },
+  {
+   "slug": "guides-clickhouse-data-formats-sql",
+   "url": "https://clickhouse.com/docs/guides/clickhouse/data-formats/sql",
+   "title": "Inserting and dumping SQL data in ClickHouse",
+   "bytes": 5369
+  },
+  {
+   "slug": "reference-functions-regular-functions-files",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/files",
+   "title": "Files",
+   "bytes": 1155
+  },
+  {
+   "slug": "guides-clickhouse-data-formats-arrow-avro-orc",
+   "url": "https://clickhouse.com/docs/guides/clickhouse/data-formats/arrow-avro-orc",
+   "title": "Working with Avro, Arrow, and ORC data in ClickHouse",
+   "bytes": 5974
+  },
+  {
+   "slug": "reference-settings-session-settings-cast",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/cast",
+   "title": "cast_* session settings",
+   "bytes": 2269
+  },
+  {
+   "slug": "concepts-features-interfaces-tcp",
+   "url": "https://clickhouse.com/docs/concepts/features/interfaces/tcp",
+   "title": "Native interface (TCP)",
+   "bytes": 1130
+  },
+  {
+   "slug": "concepts-core-concepts-parts",
+   "url": "https://clickhouse.com/docs/concepts/core-concepts/parts",
+   "title": "Table parts",
+   "bytes": 6714
+  },
+  {
+   "slug": "reference-system-tables-asynchronous-inserts",
+   "url": "https://clickhouse.com/docs/reference/system-tables/asynchronous_inserts",
+   "title": "system.asynchronous_inserts",
+   "bytes": 2390
+  },
+  {
+   "slug": "reference-settings-session-settings-deduplicate-insert",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/deduplicate-insert",
+   "title": "deduplicate_insert_* session settings",
+   "bytes": 3076
+  },
+  {
+   "slug": "concepts-features-operations-insert-deduplicating-inserts-on-retries",
+   "url": "https://clickhouse.com/docs/concepts/features/operations/insert/deduplicating-inserts-on-retries",
+   "title": "Deduplicating inserts on retries",
+   "bytes": 25642
+  },
+  {
+   "slug": "concepts-features-interfaces-overview",
+   "url": "https://clickhouse.com/docs/concepts/features/interfaces/overview",
+   "title": "Drivers and interfaces",
+   "bytes": 2213
+  },
+  {
+   "slug": "concepts-features-operations-insert-asyncinserts",
+   "url": "https://clickhouse.com/docs/concepts/features/operations/insert/asyncinserts",
+   "title": "Asynchronous inserts (async_insert)",
+   "bytes": 11406
+  },
+  {
+   "slug": "concepts-features-interfaces-native-clients-interfaces-index",
+   "url": "https://clickhouse.com/docs/concepts/features/interfaces/native-clients-interfaces-index",
+   "title": "Native Clients and Interfaces",
+   "bytes": 1622
+  },
+  {
+   "slug": "reference-formats-rowbinary-rowbinary",
+   "url": "https://clickhouse.com/docs/reference/formats/RowBinary/RowBinary",
+   "title": "RowBinary",
+   "bytes": 45992
+  },
+  {
+   "slug": "reference-formats-json-json",
+   "url": "https://clickhouse.com/docs/reference/formats/JSON/JSON",
+   "title": "JSON",
+   "bytes": 4279
+  },
+  {
+   "slug": "get-started-quickstarts-creating-tables",
+   "url": "https://clickhouse.com/docs/get-started/quickstarts/creating-tables",
+   "title": "Creating tables in ClickHouse",
+   "bytes": 3175
+  },
+  {
+   "slug": "get-started-sample-datasets-hacker-news",
+   "url": "https://clickhouse.com/docs/get-started/sample-datasets/hacker-news",
+   "title": "parts:       []",
+   "bytes": 21491
+  },
+  {
+   "slug": "reference-settings-session-settings-optimize-trivial",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/optimize-trivial",
+   "title": "optimize_trivial_* session settings",
+   "bytes": 6504
+  },
+  {
+   "slug": "reference-statements-select-all",
+   "url": "https://clickhouse.com/docs/reference/statements/select/all",
+   "title": "ALL",
+   "bytes": 829
+  },
+  {
+   "slug": "reference-statements-select-distinct",
+   "url": "https://clickhouse.com/docs/reference/statements/select/distinct",
+   "title": "DISTINCT",
+   "bytes": 5038
+  },
+  {
+   "slug": "reference-statements-select-prewhere",
+   "url": "https://clickhouse.com/docs/reference/statements/select/prewhere",
+   "title": "PREWHERE",
+   "bytes": 5222
+  },
+  {
+   "slug": "reference-statements-select-qualify",
+   "url": "https://clickhouse.com/docs/reference/statements/select/qualify",
+   "title": "QUALIFY",
+   "bytes": 1203
+  },
+  {
+   "slug": "reference-statements-select-offset",
+   "url": "https://clickhouse.com/docs/reference/statements/select/offset",
+   "title": "OFFSET FETCH",
+   "bytes": 3294
+  },
+  {
+   "slug": "reference-statements-select-union",
+   "url": "https://clickhouse.com/docs/reference/statements/select/union",
+   "title": "UNION",
+   "bytes": 3199
+  },
+  {
+   "slug": "reference-statements-select-intersect",
+   "url": "https://clickhouse.com/docs/reference/statements/select/intersect",
+   "title": "INTERSECT",
+   "bytes": 4810
+  },
+  {
+   "slug": "reference-statements-select-except",
+   "url": "https://clickhouse.com/docs/reference/statements/select/except",
+   "title": "EXCEPT",
+   "bytes": 8166
+  },
+  {
+   "slug": "reference-statements-select-format",
+   "url": "https://clickhouse.com/docs/reference/statements/select/format",
+   "title": "FORMAT",
+   "bytes": 1471
+  },
+  {
+   "slug": "reference-statements-select-pipe-operators",
+   "url": "https://clickhouse.com/docs/reference/statements/select/pipe-operators",
+   "title": "PIPE OPERATORS",
+   "bytes": 10034
+  },
+  {
+   "slug": "reference-settings-session-settings-enable-positional-arguments",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/enable-positional-arguments",
+   "title": "enable_positional_arguments_* session settings",
+   "bytes": 1970
+  },
+  {
+   "slug": "concepts-features-configuration-settings-overview",
+   "url": "https://clickhouse.com/docs/concepts/features/configuration/settings/overview",
+   "title": "Settings Overview",
+   "bytes": 2386
+  },
+  {
+   "slug": "reference-functions-regular-functions-functions-for-nulls",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/functions-for-nulls",
+   "title": "Functions for working with nullable values",
+   "bytes": 9467
+  },
+  {
+   "slug": "reference-functions-regular-functions-logical-functions",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/logical-functions",
+   "title": "Logical functions",
+   "bytes": 5691
+  },
+  {
+   "slug": "reference-settings-session-settings-optimize",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/optimize",
+   "title": "optimize_* session settings",
+   "bytes": 15091
+  },
+  {
+   "slug": "guides-clickhouse-performance-and-monitoring-analyzer",
+   "url": "https://clickhouse.com/docs/guides/clickhouse/performance-and-monitoring/analyzer",
+   "title": "Analyzer",
+   "bytes": 16261
+  },
+  {
+   "slug": "concepts-best-practices-minimize-optimize-joins",
+   "url": "https://clickhouse.com/docs/concepts/best-practices/minimize-optimize-joins",
+   "title": "Minimize and optimize JOINs",
+   "bytes": 14128
+  },
+  {
+   "slug": "reference-functions-regular-functions-splitting-merging-functions",
+   "url": "https://clickhouse.com/docs/reference/functions/regular-functions/splitting-merging-functions",
+   "title": "Functions for splitting strings",
+   "bytes": 28955
+  },
+  {
+   "slug": "reference-settings-session-settings-short-circuit-function-evaluation",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/short-circuit-function-evaluation",
+   "title": "short_circuit_function_evaluation_* session settings",
+   "bytes": 4025
+  },
+  {
+   "slug": "reference-settings-session-settings-function",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/function",
+   "title": "function_* session settings",
+   "bytes": 3922
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-parametric-functions",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/parametric-functions",
+   "title": "Parametric Aggregate Functions",
+   "bytes": 34313
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-first-value",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/first_value",
+   "title": "first_value",
+   "bytes": 2292
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-last-value",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/last_value",
+   "title": "last_value",
+   "bytes": 1835
+  },
+  {
+   "slug": "reference-settings-session-settings-count-distinct",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/count-distinct",
+   "title": "count_distinct_* session settings",
+   "bytes": 1232
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-uniqcombined64",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/uniqCombined64",
+   "title": "uniqCombined64",
+   "bytes": 3897
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-uniqhll12",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/uniqHLL12",
+   "title": "uniqHLL12",
+   "bytes": 2922
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-uniqthetasketch",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/uniqthetasketch",
+   "title": "uniqTheta",
+   "bytes": 2574
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-quantiletiming",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/quantileTiming",
+   "title": "quantileTiming",
+   "bytes": 3459
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-quantiledeterministic",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/quantileDeterministic",
+   "title": "quantileDeterministic",
+   "bytes": 3105
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-quantileexactweighted",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/quantileExactWeighted",
+   "title": "quantileExactWeighted",
+   "bytes": 3687
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-quantiletimingweighted",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/quantileTimingWeighted",
+   "title": "quantileTimingWeighted",
+   "bytes": 3492
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-quantiletdigestweighted",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/quantileTDigestWeighted",
+   "title": "quantileTDigestWeighted",
+   "bytes": 3356
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-quantilebfloat16",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/quantileBFloat16",
+   "title": "quantileBFloat16",
+   "bytes": 2574
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-quantileddsketch",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/quantileddsketch",
+   "title": "quantileDD",
+   "bytes": 2189
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-topkweighted",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/topKWeighted",
+   "title": "topKWeighted",
+   "bytes": 2950
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-approxtopk",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/approxtopk",
+   "title": "approx_top_k",
+   "bytes": 2081
+  },
+  {
+   "slug": "reference-functions-aggregate-functions-approxtopsum",
+   "url": "https://clickhouse.com/docs/reference/functions/aggregate-functions/approxtopsum",
+   "title": "approx_top_sum",
+   "bytes": 2531
+  },
+  {
+   "slug": "reference-settings-session-settings-group-by",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/group-by",
+   "title": "group_by_* session settings",
+   "bytes": 4114
+  },
+  {
+   "slug": "reference-settings-session-settings-optimize-aggregation-in-order",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/optimize-aggregation-in-order",
+   "title": "optimize_aggregation_in_order_* session settings",
+   "bytes": 1534
+  },
+  {
+   "slug": "reference-settings-session-settings-max-bytes",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/max-bytes",
+   "title": "max_bytes_* session settings",
+   "bytes": 14473
+  },
+  {
+   "slug": "reference-settings-session-settings-min-bytes",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/min-bytes",
+   "title": "min_bytes_* session settings",
+   "bytes": 2686
+  },
+  {
+   "slug": "reference-settings-session-settings-max-memory-usage",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/max-memory-usage",
+   "title": "max_memory_usage_* session settings",
+   "bytes": 2326
+  },
+  {
+   "slug": "concepts-features-materialized-views-refreshable-materialized-view",
+   "url": "https://clickhouse.com/docs/concepts/features/materialized-views/refreshable-materialized-view",
+   "title": "Refreshable materialized view",
+   "bytes": 18136
+  },
+  {
+   "slug": "guides-clickhouse-data-modelling-schema-design",
+   "url": "https://clickhouse.com/docs/guides/clickhouse/data-modelling/schema-design",
+   "title": "Schema design",
+   "bytes": 27168
+  },
+  {
+   "slug": "reference-engines-table-engines-special-null",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/special/null",
+   "title": "Null table engine",
+   "bytes": 733
+  },
+  {
+   "slug": "reference-settings-session-settings-parallel",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/parallel",
+   "title": "parallel_* session settings",
+   "bytes": 2682
+  },
+  {
+   "slug": "concepts-best-practices-select-data-type",
+   "url": "https://clickhouse.com/docs/concepts/best-practices/select-data-type",
+   "title": "Selecting data types",
+   "bytes": 10304
+  },
+  {
+   "slug": "reference-statements-drop",
+   "url": "https://clickhouse.com/docs/reference/statements/drop",
+   "title": "DROP",
+   "bytes": 3923
+  },
+  {
+   "slug": "reference-settings-session-settings-default",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/default",
+   "title": "default_* session settings",
+   "bytes": 3476
+  },
+  {
+   "slug": "reference-statements-alter-view",
+   "url": "https://clickhouse.com/docs/reference/statements/alter/view",
+   "title": "ALTER TABLE ... MODIFY QUERY",
+   "bytes": 9924
+  },
+  {
+   "slug": "reference-system-tables-view-refreshes",
+   "url": "https://clickhouse.com/docs/reference/system-tables/view_refreshes",
+   "title": "system.view_refreshes",
+   "bytes": 4553
+  },
+  {
+   "slug": "reference-settings-server-settings-settings-default-replica",
+   "url": "https://clickhouse.com/docs/reference/settings/server-settings/settings/default-replica",
+   "title": "default_replica_* server settings",
+   "bytes": 876
+  },
+  {
+   "slug": "reference-statements-system",
+   "url": "https://clickhouse.com/docs/reference/statements/system",
+   "title": "SYSTEM",
+   "bytes": 45879
+  },
+  {
+   "slug": "get-started-sample-datasets-uk-price-paid",
+   "url": "https://clickhouse.com/docs/get-started/sample-datasets/uk-price-paid",
+   "title": "Analytical queries on UK property price data",
+   "bytes": 6507
+  },
+  {
+   "slug": "reference-settings-session-settings-mutations",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/mutations",
+   "title": "mutations_* session settings",
+   "bytes": 1438
+  },
+  {
+   "slug": "reference-settings-session-settings-optimize-use",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/optimize-use",
+   "title": "optimize_use_* session settings",
+   "bytes": 1177
+  },
+  {
+   "slug": "reference-system-tables-data-skipping-indices",
+   "url": "https://clickhouse.com/docs/reference/system-tables/data_skipping_indices",
+   "title": "system.data_skipping_indices",
+   "bytes": 2432
+  },
+  {
+   "slug": "guides-use-cases-observability-build-your-own-schema-design",
+   "url": "https://clickhouse.com/docs/guides/use-cases/observability/build-your-own/schema-design",
+   "title": "Designing a schema for observability",
+   "bytes": 97235
+  },
+  {
+   "slug": "reference-settings-session-settings-ignore",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/ignore",
+   "title": "ignore_* session settings",
+   "bytes": 3855
+  },
+  {
+   "slug": "reference-settings-merge-tree-settings-materialize",
+   "url": "https://clickhouse.com/docs/reference/settings/merge-tree-settings/materialize",
+   "title": "materialize_* MergeTree table settings",
+   "bytes": 1884
+  },
+  {
+   "slug": "reference-settings-merge-tree-settings-exclude",
+   "url": "https://clickhouse.com/docs/reference/settings/merge-tree-settings/exclude",
+   "title": "exclude_* MergeTree table settings",
+   "bytes": 2420
+  },
+  {
+   "slug": "reference-system-tables-mutations",
+   "url": "https://clickhouse.com/docs/reference/system-tables/mutations",
+   "title": "system.mutations",
+   "bytes": 7331
+  },
+  {
+   "slug": "reference-settings-session-settings-lightweight",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/lightweight",
+   "title": "lightweight_* session settings",
+   "bytes": 2317
+  },
+  {
+   "slug": "reference-statements-alter-apply-deleted-mask",
+   "url": "https://clickhouse.com/docs/reference/statements/alter/apply-deleted-mask",
+   "title": "ALTER TABLE ... APPLY DELETED MASK",
+   "bytes": 1070
+  },
+  {
+   "slug": "reference-settings-merge-tree-settings-min-age",
+   "url": "https://clickhouse.com/docs/reference/settings/merge-tree-settings/min-age",
+   "title": "min_age_* MergeTree table settings",
+   "bytes": 879
+  },
+  {
+   "slug": "reference-statements-update",
+   "url": "https://clickhouse.com/docs/reference/statements/update",
+   "title": "UPDATE",
+   "bytes": 9470
+  },
+  {
+   "slug": "reference-statements-truncate",
+   "url": "https://clickhouse.com/docs/reference/statements/truncate",
+   "title": "TRUNCATE",
+   "bytes": 3157
+  },
+  {
+   "slug": "reference-settings-session-settings-alter",
+   "url": "https://clickhouse.com/docs/reference/settings/session-settings/alter",
+   "title": "alter_* session settings",
+   "bytes": 3499
+  },
+  {
+   "slug": "reference-engines-table-engines-special-view",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/special/view",
+   "title": "View table engine",
+   "bytes": 708
+  },
+  {
+   "slug": "reference-engines-table-engines-special-file",
+   "url": "https://clickhouse.com/docs/reference/engines/table-engines/special/file",
+   "title": "File table engine",
+   "bytes": 6591
+  },
+  {
+   "slug": "reference-statements-alter-ttl",
+   "url": "https://clickhouse.com/docs/reference/statements/alter/ttl",
+   "title": "ALTER TABLE ... MODIFY TTL",
+   "bytes": 2593
+  },
+  {
+   "slug": "get-started-about-intro",
+   "url": "https://clickhouse.com/docs/get-started/about/intro",
+   "title": "What is ClickHouse?",
+   "bytes": 7814
+  },
+  {
+   "slug": "reference-statements-alter-apply-patches",
+   "url": "https://clickhouse.com/docs/reference/statements/alter/apply-patches",
+   "title": "ALTER TABLE ... APPLY PATCHES",
+   "bytes": 2575
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://clickhouse.com/learn/certification",
+   "slug": "clickhouse-com-learn-certification",
+   "title": "Certification"
+  },
+  {
+   "url": "https://clickhouse.com/blog/first-official-clickhouse-certification",
+   "slug": "clickhouse-com-blog-first-official-clickhouse-certification",
+   "title": "First Official Clickhouse Certification"
+  }
+ ]
+}
